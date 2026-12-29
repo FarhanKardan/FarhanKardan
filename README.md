@@ -10,9 +10,10 @@
 |---|---|
 | [deribit_engine](https://github.com/FarhanKardan/deribit_engine) | Systematic options engine: realtime feed, multi-leg strategies, risk gates, paper trading by default |
 | [deribit-py](https://github.com/FarhanKardan/deribit-py) | Async Python client for Deribit options (REST and WebSocket) |
+| [tsemc_Engine](https://github.com/FarhanKardan/tsemc_Engine) | Arbitrage scanner and market data aggregator for the Tehran Stock Exchange |
 | [QPM_course](https://github.com/FarhanKardan/QPM_course) | Crypto portfolio lab, from asset selection to live execution (in Persian) |
 | [intoToQuant](https://github.com/FarhanKardan/intoToQuant) | Introduction to quantitative trading in Python |
-| [Kardan_website](https://github.com/FarhanKardan/Kardan_website) | Career consulting platform: FastAPI, CV builder, job scrapers, Telegram bot |
+| [polymarketQE](https://github.com/FarhanKardan/polymarketQE) | Time-aware data feeder for Polymarket BTC 15-minute markets |
 
 ## Contact
 
