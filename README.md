@@ -1,16 +1,15 @@
-## Hi there 👋
+# Farhan Kardan
 
-<!--
-**FarhanKardan/FarhanKardan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Quant Developer in Dubai** · Market making · Execution · Options
 
-Here are some ideas to get you started:
+**Stack:** Python, Go, C++, Kafka
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+- [deribit-py](https://github.com/FarhanKardan/deribit-py): async Python client for the Deribit options market (REST and WebSocket)
+- [QPM_course](https://github.com/FarhanKardan/QPM_course): crypto portfolio lab, from symbol selection to live execution (in Persian)
+- [intoToQuant](https://github.com/FarhanKardan/intoToQuant): introduction to quantitative trading in Python
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/farhan-kardan/)
